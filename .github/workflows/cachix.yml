@@ -49,7 +49,7 @@ jobs:
       - name: Install Nix
         uses: cachix/install-nix-action@f0447bf06aa65bf41cbcb8dc59be1676534b620c # v32.1.1
         with:
-          extra-conf: |
+          extra_nix_config: |
             extra-platforms = aarch64-linux
 
       - name: Setup Cachix
